@@ -21,13 +21,6 @@ Antes de entrar na área de dados, trabalhei com atendimento ao público e hospi
             src="https://img.shields.io/badge/Portf%C3%B3lio-Ver%20projetos-1F3A5F?style=for-the-badge&logo=githubpages&logoColor=white"
         />
     </a>
-    <a href="https://github.com/AleCS2002?tab=followers">
-        <img
-            alt="Seguidores"
-            title="Me siga no GitHub"
-            src="https://img.shields.io/github/followers/AleCS2002?style=for-the-badge&logo=github&label=Seguidores&color=236ad3"
-        />
-    </a>
 </p>
 
 ---
